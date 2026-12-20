@@ -1,12 +1,12 @@
 # skyscrap-measure
 
-building height estimator via pixel reference scaling, trigonometry, and exif inspection on streamlit.
+building height estimator with interactive photo pixel ruler overlay, trigonometry, and exif inspector.
 
 ## what it does
-estimates skyscraper/building height from either a reference object's pixel height, clinometer distance + elevation angle, or uploaded photo exif tags.
+upload a building photo to align cyan/red pixel ruler overlays interactively, compute height via reference scaling or clinometer trigonometry, and inspect exif metadata.
 
 ## what's not working / current limits
-pixel coordinates are entered manually rather than auto-detected via bounding boxes.
+none—visual ruler overlay, trigonometry, and exif inspection all run end-to-end.
 
 ## live app
 [https://anand0295-skyscrap-measure-app-nzlb1x.streamlit.app/](https://anand0295-skyscrap-measure-app-nzlb1x.streamlit.app/)
